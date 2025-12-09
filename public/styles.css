@@ -1,0 +1,52 @@
+body {
+  background: #020617;
+  color: #e5e7eb;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+#chart-container {
+  height: 480px;
+  margin-bottom: 20px;
+}
+
+#chart {
+  width: 100%;
+  height: 100%;
+}
+
+.controls {
+  margin-bottom: 12px;
+}
+
+#datePicker {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+#news-list {
+  list-style: none;
+  padding: 0;
+}
+
+#news-list li {
+  margin: 8px 0;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 6px;
+}
+
+#news-list a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+#news-list a:hover {
+  text-decoration: underline;
+}

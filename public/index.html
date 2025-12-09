@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TSLA Stock Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lightweight Charts v4  (FIXED!) -->
+  <script src="https://unpkg.com/lightweight-charts@4.0.0/dist/lightweight-charts.standalone.production.js"></script>
+
+  <!-- Vanilla JS Datepicker -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/css/datepicker-bulma.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/datepicker-full.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>TSLA Stock Dashboard</h1>
+
+    <div class="controls">
+      <label>Select date:</label>
+      <input id="datePicker" type="text" autocomplete="off" placeholder="Select date" />
+    </div>
+
+    <div id="chart-container">
+      <div id="chart"></div>
+    </div>
+
+    <h2>Latest News</h2>
+    <ul id="news-list"></ul>
+  </div>
+
+  <!-- Main Logic -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
